@@ -5,7 +5,7 @@ Play one puzzle (épreuve) of v0.8 at a time, about a minute each. Phone-first.
 - Index: `index.html`
 - One puzzle: `sandbox.html?ep=<id>&seed=N` (`&debug=1` shows the answer)
 - Batch 1: `codebreaker`, `liar`, `nextinline`
-- Batch 2: `jacklogic`, `tuning`, `maze`
+- Batch 2: `jacklogic`, `wordlock` (replaced Tuning Fork), `barflip` (replaced Blackout Maze) — see docs/v08-round2.md
 - Batch 3: `simon`, `safecracker`, `gaze`
 - Batch 4: `clocklock`, `lastcut`, `handshake`
 
